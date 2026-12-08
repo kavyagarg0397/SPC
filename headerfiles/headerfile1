@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <string.h>
+#include <math.h>
+#include <stdlib.h>
+#include <ctype.h>
+#include <time.h>
+int main(){
+    char myword[]="Welcome Home";
+    char destinationword[strlen(myword)];
+    printf(" the length of the string is: %d", strlen(myword));
+    strcpy(destinationword,myword);
+    printf("\n the copied string is: %s\n", destinationword);
+    (strcmp(myword,destinationword)==0)?printf("equal\n"):printf("not equal\n");
+    printf("%.0f\n",pow(6,2));
+    printf("%.0f\n",sqrt(6));
+    printf("%f\n",ceil(7.1));
+    printf("%f\n",floor(7.1));
+    printf("%d\n",abs(-4));
+    (isalpha('A'))?printf("is alphabet\n"):printf("not an alphabet\n");
+    printf("%d\n",toupper('a'));
+    time_t mytime;
+    time(&mytime);
+    printf("%s\n",ctime(&mytime));
+    return 0;
+}

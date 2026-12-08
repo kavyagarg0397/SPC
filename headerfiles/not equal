@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include <string.h>
+int main(){
+    char myword[]="Welcome Home";
+    char differword[]="home";
+    char destinationword[strlen(myword)];
+    printf(" the length of the string is: %d", strlen(myword));
+    strcpy(destinationword,myword);
+    printf("\n the copied string is: %s", destinationword);
+                        (strcmp(differword,destinationword)==0)?printf("equal"):printf("not equal");
+    return 0;
+}
