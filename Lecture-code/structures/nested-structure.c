@@ -21,12 +21,12 @@ int main(){
     int n,i,amount;
     scanf("%d",&n);
     struct PatientInfo P1[n];
-    for(i=0,i<n,i++){
-        scanf("%d %s %s %s %d %s %d\n",&P1[i].id,&P1[i].name,&P1[i].A1.city,&P1[i].A1.state,&P1[i].A1.pincode,&P1[i].M1.disease,&P1[i].M1.fees);
+    for(i=0;i<n;i++){
+        printf("%d %s %s %s %d %s %d\n",&P1[i].id,&P1[i].name,&P1[i].A1.city,&P1[i].A1.state,&P1[i].A1.pincode,&P1[i].M1.disease,&P1[i].M1.fees);
 
     }
     scanf("%d",&amount);
-    for(i=0,i<n,i++){
+    for(i=0;i<n;i++){
         if(P1[1].M1.fees<amount){
         printf("%d %s %s %s %d %s %d\n",&P1[i].id,&P1[i].name,&P1[i].A1.city,&P1[i].A1.state,&P1[i].A1.pincode,&P1[i].M1.disease,&P1[i].M1.fees);
         }
