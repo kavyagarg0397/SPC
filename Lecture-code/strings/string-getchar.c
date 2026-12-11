@@ -7,7 +7,7 @@ int main(){
         word[i] = letter;
         i++;
     }
-    word[i]='\0';  
+    word[i]='\0';   
     // puts(word);
     printf("%s",word);
 }
